@@ -9,6 +9,15 @@
 
 > Transformar la interacción con la tecnología en una experiencia más accesible, mediante la voz.
 
+<p align="center">
+  <a href="https://maoyinggomez.github.io/ASISTENTE/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Probar%20demostraci%C3%B3n%20en%20vivo-Visi%C3%B3n%20AI%202.0-6D28D9?style=for-the-badge" alt="Probar demostración en vivo de Visión AI 2.0">
+  </a>
+</p>
+
+<p align="center"><b>Demo web:</b> <a href="https://maoyinggomez.github.io/ASISTENTE/">maoyinggomez.github.io/ASISTENTE</a> · No requiere instalar nada.<br>
+<sub>Recomendado: Google Chrome en escritorio o Android. Al iniciar la escucha, permite el acceso al micrófono.</sub></p>
+
 ## El problema
 
 Las interfaces centradas exclusivamente en elementos visuales pueden representar barreras para personas con discapacidad visual o baja visión. Visión AI explora una alternativa de interacción por voz que permite consultar información cotidiana y escuchar textos sin depender únicamente de la lectura en pantalla.
